@@ -1,0 +1,79 @@
+
+/* Remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main background */
+.hero {
+    background-color: #E4F9F5;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Main heading */
+h1 {
+    font-family: 'Sacramento', cursive;
+    font-size: 5.5rem;
+    color: #66BFBF;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+/* Subtitle */
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    color: #66bfbf;
+    font-weight: 400;
+}
+
+/* Position the introduction */
+.intro {
+    padding-top: 150px;
+}
+
+/* First cloud */
+.top-cloud {
+    position: absolute;
+    right: 20%;
+    top: 50px;
+    width: 160px;
+}
+
+/* Second cloud */
+.bottom-cloud {
+    position: absolute;
+    left: 17%;
+    top: 55%;
+    width: 160px;
+}
+
+/* Mountain */
+.mountain {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 580px;
+    max-width: 90%;
+}
+
+h1 {
+    font-family: 'Sacramento', cursive;
+    color: #66BFBF;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    color: #40514E;
+}
+
+.background{
+    background-color: #66BFBF;
+}
