@@ -1,0 +1,122 @@
+/*string length*/
+var tweet = prompt("Compose your tweet");
+var tweetCount = tweet.length;
+alert("you have written" + tweetCount+ "characters,you have left"+140-tweetcount);
+
+/*casing*/
+var username = prompt("enter your name");
+var first = username.charAt(0);
+if(first != first.toUpperCase()){
+    alert("enter the first letter in uppercase");
+}
+
+/*calculation*/
+var dogAge = prompt("What is your dogs age");
+var human = ((dogAge - 2)*4)+21;
+alert("your dog is " + human + " years old in human years");
+
+
+/*functions*/
+function main(){
+ 
+ movefourtimes();
+ turnLeft();
+ movefourtimes();
+   
+}
+
+function movefourtimes(){
+   move();
+   move();
+   move();
+   move();
+}
+
+/*functions*/
+function main(){
+ 
+putBeeper();
+diagonalBeeper();
+diagonalBeeper();
+diagonalBeeper();
+diagonalBeeper();
+   
+}
+
+function diagonalBeeper(){
+   move();
+   turnLeft();
+   move();
+   putBeeper();
+   turnRight();
+   
+}
+
+/*functions*/
+function main(){
+   beepersRight();
+   goUpTurnLeft();
+   beepersLeft();
+   goUpTurnRight();
+   beepersRight();
+   goUpTurnLeft();
+   beepersLeft();
+   goUpTurnRight();
+   beepersRight();
+}
+ 
+function goUpTurnRight() {
+   turnRight();
+   move();
+   turnRight();
+}
+ 
+function goUpTurnLeft() {
+   turnLeft();
+   move();
+   turnLeft();
+}
+ 
+function beepersRight() {
+   putBeeper();
+   move();
+   move();
+   putBeeper();
+   move();
+   move();
+   putBeeper();  
+}
+ 
+function beepersLeft() {
+   move();
+   putBeeper();
+   move();
+   move();
+   putBeeper();
+   move();
+}
+
+
+/*console*/
+function lifeInWeeks(age) {
+    var dmonth = 90 * 12;
+    var dweek = 90 * 52;
+    var ddays = 90 * 365;
+
+    var month = age * 12;
+    var weeks = age * 52;
+    var days = age * 365;
+
+    console.log("You have " + (ddays - days) + " days, " + (dweek - weeks) + " weeks, and " + (dmonth - month) + " months left.");
+}
+
+lifeInWeeks(56);
+
+
+
+/*bmiCalculator*/
+function bmiCalculator(weight,height){
+    return Math.round(weight/(height*height));
+}
+
+
