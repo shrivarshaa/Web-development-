@@ -91,6 +91,6 @@ document.querySelector("h1").innerHTML = "Good Bye";
 document.querySelector("h1").innerHTML = "<em>Good Bye</em>";
 '<em>Good Bye</em>'
 
-*/getter and setter*/
+/*getter and setter*/
 document.querySelector("a").getAttribute("href");
 document.querySelector("a").setAttribute("href", "https://www.youtube.com");
